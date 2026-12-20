@@ -1,4 +1,4 @@
-"""One sick day excuse, first draft after Astra review.
+"""One sick day excuse, revised after Astra review.
 
 Astra's superglue glasses excuse sounded like a real text to a boss, so the line kept the helpline twist and stayed deadpan.
 """
